@@ -1,0 +1,37 @@
+{
+  "name": "httpforge",
+  "version": "0.7.3",
+  "description": "Composable HTTP client with retries, interceptors, response caching and pluggable auth.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test --test-reporter=spec ./test/",
+    "lint": "eslint src test --ext .ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "http",
+    "client",
+    "fetch",
+    "retry",
+    "interceptor",
+    "cache",
+    "rest"
+  ],
+  "engines": {
+    "node": ">=18.17"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.4.0",
+    "eslint": "^8.57.0",
+    "@typescript-eslint/parser": "^7.4.0",
+    "@typescript-eslint/eslint-plugin": "^7.4.0"
+  }
+}
